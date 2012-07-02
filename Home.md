@@ -1,0 +1,1 @@
+Welcome to the ngx_http_substitutions_filter_module wiki!
